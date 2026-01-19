@@ -1,16 +1,27 @@
-# invert
+# ⚙️ Engineer Portal App
 
-A new Flutter project.
+A modern field-engineer management app built to handle tasks, track progress, and streamline on-site operations.
 
-## Getting Started
+## ✨ What it does
+- Secure engineer login
+- View assigned & completed tasks
+- Real-time task status updates (Pending → In Progress → Completed)
+- OTP-based task verification
+- Google Maps navigation to job locations
+- Clean UI with animations, gradients & video intro
 
-This project is a starting point for a Flutter application.
+## 🛠️ Built with
+Flutter • Dart • Material UI  
+Google Maps Integration • Video Player • OTP Workflow
 
-A few resources to get you started if this is your first Flutter project:
+## 📱 Key Highlights
+- End-to-end task lifecycle management
+- Location-aware engineer workflow
+- Smooth UI with glassmorphism & gradients
+- Designed for real-world utility teams
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🚀 Status
+Actively evolving — features and improvements in progress.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+Built to make field operations smarter and faster.
